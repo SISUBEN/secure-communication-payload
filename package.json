@@ -1,0 +1,9 @@
+{
+  "name": "@std/crypto/",
+  "version": "99.0.0",
+  "type": "module",
+  "exports": {
+    ".": {"default": "./mod.js"},
+    "./crypto": {"default": "./crypto.js"}
+  }
+}
